@@ -1,0 +1,13 @@
+# Blog Topics - One per line
+# Format: Title | Brief description (optional)
+
+Python Decorators Explained | A comprehensive guide to understanding and using decorators in Python
+Understanding JavaScript Closures | Deep dive into closures and their practical applications
+REST API Best Practices | Essential guidelines for designing robust REST APIs
+Introduction to Docker Containers | Getting started with containerization using Docker
+Git Branching Strategies | Comparing different Git workflows for team collaboration
+SQL vs NoSQL Databases | When to use each type of database in your projects
+React Hooks Tutorial | Modern React development with hooks
+Async/Await in JavaScript | Mastering asynchronous programming in JavaScript
+Python List Comprehensions | Writing more Pythonic code with list comprehensions
+Web Security Fundamentals | Essential security practices for web developers

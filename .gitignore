@@ -1,0 +1,65 @@
+# Environment variables (contains API keys and credentials)
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Scraped data (don't commit personal data)
+*.csv
+linkedin_scraper/*.csv
+
+# Generated blog articles (can be regenerated)
+blog_generator/blog/*.md
+
+# Logs
+*.log
+
+# Chrome driver
+chromedriver
+chromedriver.exe
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# OS
+Thumbs.db
