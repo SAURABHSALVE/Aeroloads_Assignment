@@ -1,0 +1,12 @@
+
+# Format: +1234567890 (include country code)
+# Lines starting with # are ignored
+
+
++919766789387
++1987654321
++1555123456
+
+
++1555987654  # John Doe
++1555456789  # Jane Smith

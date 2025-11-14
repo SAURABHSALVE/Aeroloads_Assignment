@@ -1,6 +1,6 @@
 # Programming Assignment Repository
 
-This repository contains 2 complete projects as requested:
+This repository contains 3 complete projects:
 
 ## 📁 Project Structure
 
@@ -21,6 +21,13 @@ This repository contains 2 complete projects as requested:
 │   ├── requirements.txt
 │   ├── README.md
 │   └── blog/                  # Generated articles
+│
+├── autodialer/                # Project 3: Automated Phone Dialer
+│   ├── autodialer.py
+│   ├── phone_numbers.txt
+│   ├── requirements.txt
+│   ├── .env.example
+│   └── README.md
 │
 └── README.md                  # This file
 ```
@@ -159,6 +166,57 @@ blog/
 
 ---
 
+## 📞 Project 3: AutoDialer
+
+**Location:** `autodialer/`
+
+### Description
+Automated phone calling system using Twilio API. Makes calls to a list of phone numbers with custom voice messages.
+
+### Features
+- ✅ Automated calling to multiple numbers
+- ✅ Custom voice messages
+- ✅ Configurable delays between calls
+- ✅ Call logging
+- ✅ Error handling
+- ✅ Very affordable (~$0.013/minute)
+
+### Quick Start
+```bash
+cd autodialer
+pip install -r requirements.txt
+
+# Create .env with Twilio credentials
+# TWILIO_ACCOUNT_SID=ACxxxxx...
+# TWILIO_AUTH_TOKEN=xxxxx...
+# TWILIO_PHONE_NUMBER=+1234567890
+
+# Add numbers to phone_numbers.txt
+python autodialer.py
+```
+
+### Usage
+1. Get Twilio account (free trial: $15 credit)
+2. Add credentials to `.env`
+3. Add phone numbers to `phone_numbers.txt`
+4. Run script and enter message
+5. Confirm to start dialing
+
+### Output
+- Console progress with call status
+- `call_log.txt` with detailed log
+
+### Documentation
+- [README.md](autodialer/README.md) - Complete guide with Twilio setup
+
+### Cost
+- **$0.013 per minute** (US calls)
+- **$1/month** for phone number
+- **$15 free** trial credit
+- Very affordable for small-scale use!
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -191,19 +249,27 @@ pip install -r requirements.txt
 python blog_generator.py
 ```
 
+**For AutoDialer:**
+```bash
+cd autodialer
+pip install -r requirements.txt
+# Create .env with Twilio credentials
+python autodialer.py
+```
+
 ---
 
 ## 📊 Project Comparison
 
-| Feature | LinkedIn Scraper | Blog Generator |
-|---------|-----------------|----------------|
-| **Purpose** | Scrape LinkedIn profiles | Generate blog articles |
-| **Technology** | Selenium, undetected-chromedriver | OpenAI API |
-| **Input** | LinkedIn profile URLs | Article titles |
-| **Output** | CSV file | Markdown files |
-| **Cost** | Free (requires account) | ~$0.002 per article |
-| **Time** | ~1 min per profile | ~10 sec per article |
-| **Difficulty** | Medium (login required) | Easy (just API key) |
+| Feature | LinkedIn Scraper | Blog Generator | AutoDialer |
+|---------|-----------------|----------------|------------|
+| **Purpose** | Scrape profiles | Generate articles | Make calls |
+| **Technology** | Selenium | OpenAI API | Twilio API |
+| **Input** | Profile URLs | Article titles | Phone numbers |
+| **Output** | CSV file | Markdown files | Call log |
+| **Cost** | Free | ~$0.002/article | ~$0.013/minute |
+| **Time** | ~1 min/profile | ~10 sec/article | Instant |
+| **Difficulty** | Medium | Easy | Easy |
 
 ---
 
