@@ -48,6 +48,9 @@ blog_generator/blog/*.md
 # Logs
 *.log
 
+# AutoDialer generated files
+autodialer/call_log.txt
+
 # Chrome driver
 chromedriver
 chromedriver.exe
